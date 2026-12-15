@@ -1,0 +1,131 @@
+{
+  "sklearn": "1.8.0",
+  "metrics": {
+    "Majority": {
+      "accuracy": 0.9396,
+      "macro_f1": 0.4844,
+      "f1_1_to_3": 0.0,
+      "precision_1_to_3": 0.0,
+      "recall_1_to_3": 0.0,
+      "confusion_actual_rows_pred_cols_4to5_then_1to3": [
+        [
+          560,
+          0
+        ],
+        [
+          36,
+          0
+        ]
+      ],
+      "convergence_warning": false
+    },
+    "TF-IDF + LogisticRegression": {
+      "accuracy": 0.9413,
+      "macro_f1": 0.7233,
+      "f1_1_to_3": 0.4776,
+      "precision_1_to_3": 0.5161,
+      "recall_1_to_3": 0.4444,
+      "confusion_actual_rows_pred_cols_4to5_then_1to3": [
+        [
+          545,
+          15
+        ],
+        [
+          20,
+          16
+        ]
+      ],
+      "convergence_warning": false
+    },
+    "TF-IDF + MLP (64, 16)": {
+      "accuracy": 0.953,
+      "macro_f1": 0.7185,
+      "f1_1_to_3": 0.4615,
+      "precision_1_to_3": 0.75,
+      "recall_1_to_3": 0.3333,
+      "confusion_actual_rows_pred_cols_4to5_then_1to3": [
+        [
+          556,
+          4
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "convergence_warning": true
+    }
+  },
+  "topics_exploratory_train_only": [
+    {
+      "topic": 1,
+      "terms": [
+        "крем",
+        "хороший",
+        "увлажняет",
+        "впитывается",
+        "хорошо",
+        "быстро",
+        "рук",
+        "отличный"
+      ],
+      "train_docs": 258
+    },
+    {
+      "topic": 2,
+      "terms": [
+        "кожу",
+        "очищает",
+        "хорошо",
+        "сушит",
+        "пенка",
+        "гель",
+        "стягивает",
+        "умывания"
+      ],
+      "train_docs": 312
+    },
+    {
+      "topic": 3,
+      "terms": [
+        "раз",
+        "первый",
+        "беру",
+        "нравится",
+        "покупаю",
+        "второй",
+        "кожи",
+        "отличный"
+      ],
+      "train_docs": 183
+    },
+    {
+      "topic": 4,
+      "terms": [
+        "кожа",
+        "сыворотка",
+        "маска",
+        "пользуюсь",
+        "хорошая",
+        "отличная",
+        "эффект",
+        "кожи"
+      ],
+      "train_docs": 765
+    },
+    {
+      "topic": 5,
+      "terms": [
+        "приятный",
+        "запах",
+        "аромат",
+        "бальзам",
+        "текстура",
+        "ненавязчивый",
+        "впитывается",
+        "быстро"
+      ],
+      "train_docs": 263
+    }
+  ]
+}
